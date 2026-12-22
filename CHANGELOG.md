@@ -1,4 +1,27 @@
 
+## [0.1.4](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/compare/v0.1.3...v0.1.4) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** Update zapjavaversion to v1.0.18 ([96f82ab](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/96f82abda4839568da51ec2e7113b81432c1e3ee))
+
+* **deps:** Update zapjavaversion to v1.0.19 ([5289fb7](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/5289fb7c67cd7ccde52f9540e63c2901e9a100c6))
+
+
+
+### Dependency Updates
+
+* **deps:** Update gradle to v8.14.7 ([f4368a6](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/f4368a6a81b5cad6f5c9d194613a0e9f8ac23b61))
+
+* **deps:** Update dependency java-jdk to v25.0.5+100000002.0.lts ([f64fc6d](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/f64fc6dd2736179f0702cd3295a8a6e30d71ddab))
+
+* **deps:** Update gradle to v8.14.8 ([634194b](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/634194bdb73d525a5ae7236550c3d924e51db726))
+
+* **deps:** Update gradle to v8.14.9 ([85b828f](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/commit/85b828fb6d806b89c2394bbf31b30ce0d43204ff))
+
+
+
+
 ## [0.1.3](https://github.com/ContinuousSecurityTooling/zap-gradle-plugin/compare/v0.1.2...v0.1.3) (2026-10-30)
 
 ### Bug Fixes
